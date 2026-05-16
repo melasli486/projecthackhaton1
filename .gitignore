@@ -179,3 +179,21 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Özel Çevre Değişkenleri ve API Anahtarları
+.env
+
+# Geçici İhbar Görselleri ve XAI Çıktıları
+temp_uploads/
+xai_*.jpg
+
+# RAG / Mevzuat Vektör Veri Tabanı
+chroma_db/
+
+# Python Önbellek Klasörleri
+backend/__pycache__/
+__pycache__/
+
+# Büyük Yapay Zeka Model Ağırlıkları (GitHub Engelini Aşmak İçin)
+*.gguf
+*.pt
